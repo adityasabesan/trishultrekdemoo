@@ -3,16 +3,14 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 import { SiteHeader, SiteFooter, PageIntro, SAFETY_NOTICE } from "@/components/site/Chrome";
 import { Reveal } from "@/components/site/Interactive";
 import { waLink } from "@/data/site";
-import shishpal from "@/assets/Shishpal_Rana.jpeg";
-import sildar from "@/assets/Singh_Rawat.jpeg";
-import vivesh from "@/assets/Vivesh_Rawat.jpg";
+import { FEATURED_FOUNDER, TEAM_FOUNDERS } from "@/data/founders";
 import trailGroup from "@/assets/trek_ppl.jpeg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About Trishul Treks — Our Story and Team in Sankri" },
-      { name: "description", content: "Meet the Sankri-based team behind Trishul Treks: founders Shishpal Rana and Sildar Singh Rawat, and co-founder Vivesh Rawat." },
+      { name: "description", content: "Meet the Sankri-based team behind Trishul Treks: founders Shishpal Rana, Sildar Singh Rawat and Videsh Pawar, and co-founder Vivesh Rawat." },
       { property: "og:title", content: "About Trishul Treks" },
       { property: "og:description", content: "The local team behind Trishul Treks, based in Sankri, Uttarakhand." },
       { property: "og:type", content: "website" },
@@ -53,17 +51,17 @@ function About() {
       <section className="border-y bg-card">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-[1fr_1.2fr] md:px-10 md:py-28">
           <Reveal>
-            <img src={shishpal} alt="Shishpal Rana, Founder of Trishul Treks" className="aspect-[4/5] w-full object-cover" />
+            <img src={FEATURED_FOUNDER.img} alt={`${FEATURED_FOUNDER.name}, ${FEATURED_FOUNDER.role} of Trishul Treks`} className="aspect-[4/5] w-full object-cover" />
           </Reveal>
           <Reveal className="self-center">
-            <p className="eyebrow text-primary">Founder</p>
-            <h2 className="mt-3 text-5xl md:text-6xl">Shishpal Rana</h2>
+            <p className="eyebrow text-primary">{FEATURED_FOUNDER.role}</p>
+            <h2 className="mt-3 text-5xl md:text-6xl">{FEATURED_FOUNDER.name}</h2>
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted-foreground">
               <p>
                 Shishpal Rana founded Trishul Treks in Sankri, the village at the foot of Kedarkantha and the gateway to the Har Ki Dun and Ruinsara valleys.
               </p>
               <p>
-                He works alongside founder Sildar Singh Rawat and co-founder Vivesh Rawat to plan routes, organise groups and look after guests from the first message to the drive home.
+                He works alongside fellow founders Sildar Singh Rawat and Videsh Pawar, and co-founder Vivesh Rawat, to plan routes, organise groups and look after guests from the first message to the drive home.
               </p>
             </div>
             <a href={waLink()} target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:bg-forest">
@@ -79,11 +77,8 @@ function About() {
           <p className="eyebrow text-primary">The team</p>
           <h2 className="mt-3 text-4xl md:text-5xl">Running the trails together.</h2>
         </Reveal>
-        <div className="mt-12 grid gap-10 sm:grid-cols-2">
-          {[
-            { img: sildar, name: "Sildar Singh Rawat", role: "Founder", text: "Founder of Trishul Treks, part of the Sankri team that plans and runs our treks." },
-            { img: vivesh, name: "Vivesh Rawat", role: "Co-founder", text: "Co-founder of Trishul Treks, part of the Sankri team that plans and runs our treks." },
-          ].map((f) => (
+        <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          {TEAM_FOUNDERS.map((f) => (
             <Reveal key={f.name}>
               <figure className="grid grid-cols-[0.8fr_1fr] gap-6">
                 <img src={f.img} alt={`${f.name}, ${f.role} of Trishul Treks`} loading="lazy" className="aspect-[3/4] w-full object-cover" />

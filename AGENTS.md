@@ -14,3 +14,4 @@
 - Enquiries are sent by opening WhatsApp/email with a pre-filled message (no backend) — keeps the site static-hostable.
 - New standalone yatras live in `src/data/yatras.ts` and use `/yatras/$slug`; the shared homepage catalogue combines them with the unchanged trek records so new offerings do not overwrite legacy packages.
 - Homepage gallery selections and Sankri FAQ content live in `src/data/homepage.ts`, reusing approved photo records so attribution and content remain centralized.
+- Founder records and approved portraits live in `src/data/founders.ts` so homepage and About profiles share consistent names and roles.

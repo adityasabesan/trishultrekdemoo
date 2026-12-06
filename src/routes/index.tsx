@@ -8,9 +8,7 @@ import { FEATURED, RENTALS, inr } from "@/data/treks";
 import { HOME_CATALOGUE } from "@/data/catalogue";
 import { HOME_STATS, waLink, mailLink } from "@/data/site";
 import { TRAIL_GALLERY as GALLERY } from "@/data/homepage";
-import shishpal from "@/assets/Shishpal_Rana.jpeg";
-import sildar from "@/assets/Singh_Rawat.jpeg";
-import vivesh from "@/assets/Vivesh_Rawat.jpg";
+import { ALL_FOUNDERS } from "@/data/founders";
 import sunrise from "@/assets/summit-sunrise.jpeg";
 
 const firstTrek = FEATURED[0];
@@ -198,12 +196,8 @@ function Home() {
               About us <ArrowRight size={16} />
             </Link>
           </Reveal>
-          <div className="grid grid-cols-3 gap-4 md:gap-6">
-            {[
-              { img: shishpal, name: "Shishpal Rana", role: "Founder" },
-              { img: sildar, name: "Sildar Singh Rawat", role: "Founder" },
-              { img: vivesh, name: "Vivesh Rawat", role: "Co-founder" },
-            ].map((f) => (
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+            {ALL_FOUNDERS.map((f) => (
               <Reveal key={f.name}>
                 <figure>
                   <div className="overflow-hidden"><img src={f.img} alt={`${f.name}, ${f.role} of Trishul Treks`} loading="lazy" className="aspect-[3/4] w-full object-cover" /></div>
