@@ -10,3 +10,8 @@
 - [x] Replace understated team headings and move the trek-details link above the catalogue.
 - [x] Add three genuine Uttarakhand photographs without replacing existing images.
 - [x] Add a concise Sankri logistics FAQ and verify desktop/mobile interactions.
+
+## Founder profile
+- [x] Add Videsh Pawar’s supplied photo and Founder title to the homepage and About page.
+- [x] Add the client-provided details about client safety, briefings, and eco-friendly mountain hospitality.
+- [x] Recheck the updated profile and portrait on desktop and mobile.

@@ -26,7 +26,7 @@ export const TEAM_FOUNDERS = [
     img: videshPortrait.url,
     name: "Videsh Pawar",
     role: "Founder",
-    text: "Founder of Trishul Treks.",
+    text: "Founder of Trishul Treks; part of the Sankri team dedicated to client safety, briefings, and eco-friendly mountain hospitality.",
   },
 ];
 
