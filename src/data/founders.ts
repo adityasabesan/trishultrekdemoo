@@ -1,7 +1,7 @@
 import shishpal from "@/assets/Shishpal_Rana.jpeg";
 import sildar from "@/assets/Singh_Rawat.jpeg";
 import vivesh from "@/assets/Vivesh_Rawat.jpg";
-import videshPortrait from "@/assets/Videsh_Pawar.jpeg.asset.json";
+import videshPortrait from "@/assets/Videsh_Pawar.jpeg";
 
 export const FEATURED_FOUNDER = {
   img: shishpal,
@@ -23,7 +23,7 @@ export const TEAM_FOUNDERS = [
     text: "Co-founder of Trishul Treks, part of the Sankri team that plans and runs our treks.",
   },
   {
-    img: videshPortrait.url,
+    img: videshPortrait,
     name: "Videsh Pawar",
     role: "Founder",
     text: "Founder of Trishul Treks; part of the Sankri team dedicated to client safety, briefings, and eco-friendly mountain hospitality.",
