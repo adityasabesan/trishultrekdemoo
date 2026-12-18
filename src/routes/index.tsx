@@ -10,6 +10,7 @@ import { HOME_STATS, waLink, mailLink } from "@/data/site";
 import { TRAIL_GALLERY as GALLERY } from "@/data/homepage";
 import { ALL_FOUNDERS } from "@/data/founders";
 import sunrise from "@/assets/summit-sunrise.jpeg";
+import googleReviewQr from "@/assets/google-review-qr.jpeg.asset.json";
 
 const firstTrek = FEATURED[0];
 if (!firstTrek) throw new Error("The homepage requires the approved hero trek.");
@@ -242,6 +243,35 @@ function Home() {
               Enquiry form <ArrowRight size={16} />
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* Google review */}
+      <section className="border-t bg-card">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 md:grid-cols-[1fr_auto] md:px-10 md:py-20">
+          <Reveal>
+            <SectionHead eyebrow="Google reviews" title="Share Your Experience" />
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              Had a great experience with Trishul Trek? We'd love to hear from you! Scan the QR code below and share your feedback on Google.
+            </p>
+          </Reveal>
+          <Reveal className="mx-auto w-full max-w-sm">
+            <figure>
+              <div className="rounded-sm bg-white p-3 shadow-sm sm:p-5">
+                <img
+                  src={googleReviewQr.url}
+                  alt="Google review QR code for Trishul Trek"
+                  width={922}
+                  height={1005}
+                  loading="lazy"
+                  className="mx-auto h-auto w-full"
+                />
+              </div>
+              <figcaption className="mt-4 text-center text-sm font-semibold text-forest">
+                Scan to Review Us on Google
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </section>
       <SiteFooter />
