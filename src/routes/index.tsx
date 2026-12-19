@@ -10,7 +10,7 @@ import { HOME_STATS, waLink, mailLink } from "@/data/site";
 import { TRAIL_GALLERY as GALLERY } from "@/data/homepage";
 import { ALL_FOUNDERS } from "@/data/founders";
 import sunrise from "@/assets/summit-sunrise.jpeg";
-import googleReviewQr from "@/assets/google-review-qr.jpeg.asset.json";
+import googleReviewQr from "@/assets/google-review-qr.jpeg";
 
 const firstTrek = FEATURED[0];
 if (!firstTrek) throw new Error("The homepage requires the approved hero trek.");
@@ -259,7 +259,7 @@ function Home() {
             <figure>
               <div className="rounded-sm bg-white p-3 shadow-sm sm:p-5">
                 <img
-                  src={googleReviewQr.url}
+                  src={googleReviewQr}
                   alt="Google review QR code for Trishul Trek"
                   width={922}
                   height={1005}
